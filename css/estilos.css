@@ -1,0 +1,33 @@
+body {
+    background-image: url("../images/fondo.jpg");
+    
+}
+
+h1 {
+    background-color: blueviolet;
+    color: white;
+    border-left: 10px solid red;
+    text-align: center;
+}
+
+img{
+    border: 10px solid black;
+    border-radius: 25px;
+    box-shadow: 10px 10px 20px black;
+    ;
+
+}
+
+#content{
+    text-align: center;
+}
+
+ul {
+    text-align: center;
+
+}
+
+li {
+    display: inline;
+    border: 2px solid black;
+}
