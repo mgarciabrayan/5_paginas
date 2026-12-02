@@ -1,6 +1,6 @@
 body {
     background-image: url("../images/fondo.jpg");
-    
+    ;
 }
 
 h1 {
@@ -14,6 +14,7 @@ img{
     border: 10px solid black;
     border-radius: 25px;
     box-shadow: 10px 10px 20px black;
+    height: 500px       
     ;
 
 }
